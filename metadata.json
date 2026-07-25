@@ -1,0 +1,6 @@
+{
+  "name": "Warm Horizon",
+  "description": "AI Travel Planner web app for curated slow travel itineraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
